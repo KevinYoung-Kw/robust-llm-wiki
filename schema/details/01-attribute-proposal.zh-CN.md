@@ -13,16 +13,16 @@
 
 ## 2. 建议的最小字段集合
 
-一个稳定的生产页面，通常至少应带这些字段：
+稳定页面至少应包含以下必填字段。示例页面在审核前保留为草稿。
 
 ```yaml
-id: "wk-..."
-title: "..."
-type: "entity|concept|topic|source|synthesis"
+id: "wk-iris"
+title: "Iris"
+type: "source"  # entity|concept|topic|source|synthesis
 source_ids:
-  - "src-..."
-last_reviewed: "YYYY-MM-DD"
-status: "draft|stable|deprecated"
+  - "src-iris"
+last_reviewed: "2026-04-17"
+status: "draft"  # draft|stable|deprecated
 topic: "..."      # 可选 / 项目自定义
 category: "..."   # 可选 / 项目自定义
 ```

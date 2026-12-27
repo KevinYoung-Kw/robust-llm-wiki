@@ -267,22 +267,22 @@ The exact enforcement belongs in the runbook, but the control-plane should defin
 An illustrative structure:
 
 ```yaml
-run_id: "run-..."
-stage: "ingest|query|lint|verify"
+run_id: "run-iris-01"
+stage: "ingest"  # ingest|query|lint|verify
 owned_files:
-  - "wiki/entities/..."
+  - "wiki/sources/iris.md"
 files_changed:
-  - "wiki/entities/..."
+  - "wiki/sources/iris.md"
 evidence_refs:
-  - "src-..."
+  - "src-iris"
 open_questions:
   - "..."
-risk_level: "R1|R2|R3"
-stop_reason: "completed|budget_reached|awaiting_verification|awaiting_human|blocked"
-next_owner: "controller|worker|verifier|human"
+risk_level: "R2"  # R1|R2|R3
+stop_reason: "awaiting_verification"  # completed|budget_reached|awaiting_verification|awaiting_human|blocked
+next_owner: "verifier"  # controller|worker|verifier|human
 coverage:
   fully_read:
-    - "raw/..."
+    - "raw/iris.md"
   partially_read:
     - "wiki/index.md"
 ```

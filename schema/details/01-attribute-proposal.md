@@ -13,16 +13,16 @@ That is why this document recommends a minimum page attribute contract.
 
 ## 2. Recommended Minimum Fields
 
-A stable production page should usually carry at least:
+These are the minimum fields for a stable page. This example starts in draft pending review.
 
 ```yaml
-id: "wk-..."
-title: "..."
-type: "entity|concept|topic|source|synthesis"
+id: "wk-iris"
+title: "Iris"
+type: "source"  # entity|concept|topic|source|synthesis
 source_ids:
-  - "src-..."
-last_reviewed: "YYYY-MM-DD"
-status: "draft|stable|deprecated"
+  - "src-iris"
+last_reviewed: "2026-04-17"
+status: "draft"  # draft|stable|deprecated
 topic: "..."      # optional / project-specific
 category: "..."   # optional / project-specific
 ```
